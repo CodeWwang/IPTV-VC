@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_description">维奇智能 VCTV 直播播放器，支持频道搜索与节目单浏览。仅供个人使用，禁止商业用途。</string>
+    <string name="search_hint">搜索频道…</string>
+    <string name="loading_description">正在加载</string>
+    <string name="brand_title">维奇智能 VCTV</string>
+    <string name="brand_subtitle">VCTV LIVE  /  智能直播中心</string>
+    <string name="now_playing">NOW PLAYING</string>
+    <string name="epg_eyebrow">PROGRAM GUIDE  /  节目指南</string>
+    <string name="remote_hint">← → 分类    ↑ ↓ 选台    确定 播放    返回 收起</string>
+    <string name="about_button">关于</string>
+    <string name="about_title">关于 维奇智能 VCTV</string>
+    <string name="about_message">版本 %1$s\n\n本软件仅供个人使用，切勿传播，不做任何商业用途。\n\n请遵守当地法律法规，尊重版权及内容来源。</string>
+    <string name="about_confirm">知道了</string>
+</resources>
