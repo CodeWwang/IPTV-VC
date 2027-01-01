@@ -3,7 +3,7 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 
-val iptvVersion = "2.0"
+val iptvVersion = "2.1"
 
 android {
     namespace = "com.fnos.iptv.tv"
@@ -13,7 +13,7 @@ android {
         applicationId = "app.iptv.live.iptv20"
         minSdk = 23
         targetSdk = 35
-        versionCode = 24
+        versionCode = 25
         versionName = iptvVersion
         resValue("string", "app_name", "维奇智能 VCTV")
         resValue("string", "subscription_loading", "维奇智能 VCTV · 正在获取订阅")
