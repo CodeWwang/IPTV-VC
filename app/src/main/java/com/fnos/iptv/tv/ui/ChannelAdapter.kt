@@ -94,9 +94,10 @@ class ChannelAdapter(
             }
         }
 
+        // Channel ids are always generated as "m3u:<group>:<name>", so match on the display name.
         private fun logoLabel(ch: Channel): String = when {
-            ch.id.startsWith("cctv") -> ch.name.substringBefore(' ').replace("-", "\n", ignoreCase = false)
-            ch.id.startsWith("cgtn") -> "CGTN"
+            ch.name.startsWith("CCTV", ignoreCase = true) -> ch.name.substringBefore(' ').replace("-", "\n", ignoreCase = false)
+            ch.name.startsWith("CGTN", ignoreCase = true) -> "CGTN"
             else -> ch.name.take(4)
         }
     }

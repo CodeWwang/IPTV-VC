@@ -53,6 +53,8 @@ dependencies {
     implementation("androidx.media3:media3-ui:1.5.1")
 
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
+
+    testImplementation("junit:junit:4.13.2")
 }
 
 // Single delivery location for every future VCTV version.
